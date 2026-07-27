@@ -1,0 +1,28 @@
+.header {
+  padding-top: 28px; /* Space for macOS traffic lights */
+  user-select: none;
+}
+
+.header__drag-region {
+  -webkit-app-region: drag;
+  height: 28px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.header__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+}
+
+.header__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  letter-spacing: -0.5px;
+}

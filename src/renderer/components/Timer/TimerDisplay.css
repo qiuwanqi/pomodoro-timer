@@ -1,0 +1,122 @@
+/* ─── Timer Ring ─── */
+.timer-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0 0;
+}
+
+.timer-ring-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-ring {
+  /* clean, no shadow */;
+}
+
+.timer-ring-progress {
+  transition: none;  /* driven by requestAnimationFrame */
+}
+
+/* ─── Center content ─── */
+.timer-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.timer-time {
+  font-size: 52px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.timer-mode {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ─── Buttons ─── */
+.timer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  pointer-events: auto;
+}
+
+.timer-main-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  line-height: 1;
+  padding: 0;
+}
+
+.timer-main-btn:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+.timer-main-btn:active {
+  transform: scale(0.93);
+}
+
+.timer-skip-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-color);
+  background: transparent;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  color: var(--text-tertiary);
+  padding: 0;
+  line-height: 1;
+}
+
+.timer-skip-btn:hover {
+  border-color: var(--text-secondary);
+  color: var(--text-secondary);
+  background: var(--hover-bg);
+}
+
+/* ─── Session dots ─── */
+.timer-sessions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  pointer-events: none;
+}
+
+.session-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}

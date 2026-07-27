@@ -1,0 +1,34 @@
+appId: com.pomodoro.timer
+productName: Pomodoro Timer
+directories:
+  output: dist
+  buildResources: resources
+
+files:
+  - out/**/*
+  - "!node_modules"
+
+mac:
+  category: public.app-category.productivity
+  target:
+    - dmg
+    - zip
+  hardenedRuntime: true
+  artifactName: "Pomodoro-Timer-${version}-mac.${ext}"
+
+win:
+  target:
+    - nsis
+    - portable
+  artifactName: "Pomodoro-Timer-${version}-win.${ext}"
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+
+linux:
+  category: Utility
+  target:
+    - AppImage
+    - deb
+  artifactName: "Pomodoro-Timer-${version}-linux.${ext}"

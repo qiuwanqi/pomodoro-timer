@@ -1,0 +1,48 @@
+.tab-bar {
+  display: flex;
+  gap: 4px;
+  padding: 0 24px;
+  margin-bottom: 8px;
+}
+
+.tab-bar__item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.tab-bar__item:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.tab-bar__item--active {
+  background: var(--accent, #e74c3c);
+  color: #fff;
+}
+
+.tab-bar__item--active:hover {
+  background: var(--accent, #e74c3c);
+  color: #fff;
+}
+
+.tab-bar__icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tab-bar__label {
+  font-size: 13px;
+}
